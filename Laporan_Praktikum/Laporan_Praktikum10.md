@@ -609,6 +609,8 @@ int main() {
 
 #### Output 1
 
+![Screenshot Output 1](https://github.com/Farrel-13/Laporan_Praktikum11/blob/main/output/output01.png?raw=true)
+
 Program ini mengimplementasikan struktur data Graph tidak berarah menggunakan representasi multi linked list untuk menyimpan simpul bertipe karakter (char). Pada file graph.h, didefinisikan tipe infoGraph, pointer adrNode dan adrEdge, struktur ElmNode yang menyimpan informasi simpul, status visited, pointer firstEdge, dan pointer Next, serta struktur ElmEdge dan Graph. File graph.cpp memuat implementasi CreateGraph() untuk menginisialisasi graph kosong, AllocateNode() dan AllocateEdge() untuk mengalokasikan memori simpul dan sisi, InsertNode() untuk menambahkan node baru, FindNode() untuk mencari alamat node berdasarkan nilainya, ConnectNode() untuk menghubungkan dua node secara dua arah, serta PrintInfoGraph() untuk menampilkan daftar tetangga setiap node. Sementara itu, file main.cpp membentuk graph dari simpul A hingga H sesuai ilustrasi pada modul dan menampilkan keterhubungan antar simpul ke layar.
 
 ---
@@ -871,6 +873,8 @@ int main() {
 ### Output Unguided 2
 
 #### Output 1
+
+![Screenshot Output 1](https://github.com/Farrel-13/Laporan_Praktikum11/blob/main/output/output02.png?raw=true)
 
 Program ini menambahkan metode penelusuran Depth First Search (DFS) pada ADT Graph tidak berarah menggunakan stack manual berbasis pointer. Pada file graph.h dan graph.cpp, didefinisikan struktur ElmStack serta operasi manual pushManual(), popManual(), dan isEmptyManual() tanpa bergantung pada pustaka standar stack, dilengkapi ResetVisited() untuk mengatur ulang status kunjungan simpul dan PrintDFS() untuk menampilkan urutan penelusuran mendalam mulai dari simpul awal. Sementara itu, file main.cpp memanggil PrintDFS(G, A) untuk menguji hasil penelusuran mulai dari node A.
 
@@ -1212,6 +1216,8 @@ int main() {
 ### Output Unguided 3
 
 #### Output 1
+
+![Screenshot Output 1](https://github.com/Farrel-13/Laporan_Praktikum11/blob/main/output/output03.png?raw=true)
 
 Program ini melengkapi ADT Graph tidak berarah dengan metode penelusuran Breadth First Search (BFS) menggunakan queue manual berbasis pointer tanpa pustaka queue. Pada file graph.h dan graph.cpp, didefinisikan struktur ElmQueue dan ManualQueue beserta operasi createQueueManual(), isEmptyQueueManual(), enqueueManual(), dan dequeueManual() untuk menelusuri simpul secara melebar per level melalui PrintBFS(). Sementara itu, file main.cpp menjalankan PrintDFS(G, A) dan PrintBFS(G, A) pada graph yang sama agar perbedaan urutan penelusuran dapat diamati.
 
